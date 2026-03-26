@@ -1,0 +1,8 @@
+﻿  Source.cpp
+G:\CyAPITest\CyAPITest\CyAPITest\Source.cpp(47,63): error C2664: “HANDLE CreateEventW(LPSECURITY_ATTRIBUTES,BOOL,BOOL,LPCWSTR)”: 无法将参数 4 从“const char [10]”转换为“LPCWSTR”
+G:\CyAPITest\CyAPITest\CyAPITest\Source.cpp(47,52): message : 与指向的类型无关；强制转换要求 reinterpret_cast、C 样式强制转换或函数样式强制转换
+D:\Windows Kits\10\Include\10.0.19041.0\um\synchapi.h(474,1): message : 参见“CreateEventW”的声明
+G:\CyAPITest\CyAPITest\CyAPITest\Source.cpp(48,61): error C2664: “HANDLE CreateEventW(LPSECURITY_ATTRIBUTES,BOOL,BOOL,LPCWSTR)”: 无法将参数 4 从“const char [9]”转换为“LPCWSTR”
+G:\CyAPITest\CyAPITest\CyAPITest\Source.cpp(48,51): message : 与指向的类型无关；强制转换要求 reinterpret_cast、C 样式强制转换或函数样式强制转换
+D:\Windows Kits\10\Include\10.0.19041.0\um\synchapi.h(474,1): message : 参见“CreateEventW”的声明
+G:\CyAPITest\CyAPITest\CyAPITest\Source.cpp(163,50): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
